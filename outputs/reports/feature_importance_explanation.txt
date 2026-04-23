@@ -1,0 +1,17 @@
+Feature importance explanation for model: Linear Regression (Log Target)
+
+How to read this:
+- Higher value means model performance gets worse more when that feature is shuffled.
+- So higher value = feature is more important for predictions.
+
+Top features (simple explanation):
+- OverallQual: strong influence on price prediction in this model.
+- GrLivArea: strong influence on price prediction in this model.
+- Neighborhood: strong influence on price prediction in this model.
+- YearBuilt: strong influence on price prediction in this model.
+- TotalSF: strong influence on price prediction in this model.
+- 1stFlrSF: strong influence on price prediction in this model.
+- GarageArea: strong influence on price prediction in this model.
+- OverallCond: strong influence on price prediction in this model.
+- Exterior1st: strong influence on price prediction in this model.
+- 2ndFlrSF: strong influence on price prediction in this model.
